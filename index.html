@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>보건정책관리연구소(준) · 고려대학교</title>
-<meta name="description" content="고려대학교 보건정책관리연구소(준) — 데이터로 정책과 관리의 근거를 만듭니다">
+<title>보건정책관리연구소 · 고려대학교</title>
+<meta name="description" content="고려대학교 보건정책관리연구소 — 데이터로 정책과 관리의 근거를 만듭니다">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -47,6 +47,15 @@
   .menu a{color:#C6CBD2}
   .menu a:hover{color:#fff;text-decoration:none}
   .menu a.j{color:var(--crimson-l)}
+
+  /* 행사 알림 띠 */
+  .notice{background:var(--sand-2);border-bottom:1px solid var(--rule-warm)}
+  .notice .wrap{display:flex;align-items:baseline;gap:18px;padding:18px 0;flex-wrap:wrap}
+  .notice .flag{font-size:11px;letter-spacing:.14em;color:#fff;background:var(--crimson);
+    padding:4px 9px;flex:0 0 auto;align-self:center}
+  .notice .txt{flex:1 1 320px;font-size:14.5px;line-height:1.65;color:var(--ink);text-wrap:pretty}
+  .notice .when{color:var(--muted);font-size:13px}
+  .notice .go{flex:0 0 auto;font-size:13.5px;color:var(--crimson-d)}
 
   /* hero */
   .hero{position:relative;background:var(--ink);overflow:hidden}
@@ -173,6 +182,12 @@
   footer a{color:var(--dark-2)}
   footer a:hover{color:#fff}
   .note{font-size:12.5px;color:var(--muted);margin-top:16px}
+  .history{margin-top:40px}
+  .history h3{margin:0 0 6px;font-size:15px;font-weight:700;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+  .hlist{list-style:none;margin:0;padding:0}
+  .hrow{display:flex;gap:18px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.65}
+  .hy{flex:0 0 96px;color:var(--crimson-d);font-weight:500;font-variant-numeric:tabular-nums}
+  .hx{flex:1 1 auto;color:var(--ink-2);text-wrap:pretty}
 
   @media (max-width:900px){
     :root{--pad:28px}
@@ -211,15 +226,14 @@
 <div class="nav">
   <div class="wrap">
     <div class="brand">
-      <a href="index.html" style="color:inherit;text-decoration:none"><b class="t" data-ko="보건정책관리연구소(준)" data-en="Institute of Health Policy and Management">보건정책관리연구소(준)</b></a>
+      <a href="index.html" style="color:inherit;text-decoration:none"><b class="t" data-ko="보건정책관리연구소" data-en="Institute of Health Policy and Management">보건정책관리연구소</b></a>
       <span class="t" data-ko="INSTITUTE OF HEALTH POLICY AND MANAGEMENT" data-en="PREPARATORY INSTITUTE · KOREA UNIVERSITY">INSTITUTE OF HEALTH POLICY AND MANAGEMENT</span>
     </div>
     <nav class="menu">
         <a href="index.html#about" class="t on" data-ko="연구소 소개" data-en="About">연구소 소개</a>
         <a href="people.html" class="t" data-ko="구성원" data-en="People">구성원</a>
-        <a href="research.html" class="t" data-ko="과제" data-en="Projects">과제</a>
-        <a href="publications.html" class="t" data-ko="연구업적" data-en="Research output">연구업적</a>
-        <a href="service.html" class="t" data-ko="대외활동" data-en="Service">대외활동</a>
+        <a href="research.html" class="t" data-ko="연구활동" data-en="Research">연구활동</a>
+        <a href="events.html" class="t" data-ko="학술행사" data-en="Events">학술행사</a>
         <a href="https://hpolitics.org" class="j t" target="_blank" rel="noopener" data-ko="Health Politics ↗" data-en="Health Politics ↗">Health Politics ↗</a>
     </nav>
   </div>
@@ -285,6 +299,17 @@
   </div>
 </div>
 
+<div class="notice">
+  <div class="wrap">
+    <div class="flag t" data-ko="연속세미나" data-en="SEMINAR SERIES">연속세미나</div>
+    <div class="txt">
+      <div class="t" data-ko="AI 시대 보건정책 및 건강형평성 — 전 5회" data-en="Health policy and health equity in the age of AI — five sessions">AI 시대 보건정책 및 건강형평성 — 전 5회</div>
+      <div class="when t" data-ko="2026.12.9.~2027.1.20. 매주 수요일 17:00~18:10 · 온라인(Zoom)" data-en="9 Dec 2026 – 20 Jan 2027 · Wednesdays 17:00–18:10 (KST) · Online (Zoom)">2026.12.9.~2027.1.20. 매주 수요일 17:00~18:10 · 온라인(Zoom)</div>
+    </div>
+    <a class="go t" href="events.html" data-ko="일정 보기 →" data-en="See the programme →">일정 보기 →</a>
+  </div>
+</div>
+
 <section id="about">
   <div class="wrap">
     <div class="shead">
@@ -295,8 +320,15 @@
     </div>
     <div class="cols">
       <div class="c7">
-        <p class="lead t" data-ko="보건정책관리연구소(준)는 데이터 기반 보건정책 연구를 통하여 근거중심 의사결정을 지원하고, 지속가능하고 포용적인 보건의료체계 구축을 위한 전략을 개발하며, 보건정책관리 분야의 연구역량 강화 및 차세대 연구인재 양성에 기여함을 목적으로 합니다." data-en="The Institute supports evidence-based decision-making through data-driven health policy research, develops strategies for a sustainable and inclusive health system, and builds research capacity and the next generation of scholars in health policy and management.">보건정책관리연구소(준)는 데이터 기반 보건정책 연구를 통하여 근거중심 의사결정을 지원하고, 지속가능하고 포용적인 보건의료체계 구축을 위한 전략을 개발하며, 보건정책관리 분야의 연구역량 강화 및 차세대 연구인재 양성에 기여함을 목적으로 합니다.</p>
-        <p class="note t" data-ko="※ 현재 준연구소로 운영 중이며, 부설연구기관 설립 절차가 진행 중입니다." data-en="Note: currently operating as a preparatory institute; the formal establishment procedure is under way.">※ 현재 준연구소로 운영 중이며, 부설연구기관 설립 절차가 진행 중입니다.</p>
+        <p class="lead t" data-ko="보건정책관리연구소는 데이터 기반 보건정책 연구를 통하여 근거중심 의사결정을 지원하고, 지속가능하고 포용적인 보건의료체계 구축을 위한 전략을 개발하며, 보건정책관리 분야의 연구역량 강화 및 차세대 연구인재 양성에 기여함을 목적으로 합니다." data-en="The Institute supports evidence-based decision-making through data-driven health policy research, develops strategies for a sustainable and inclusive health system, and builds research capacity and the next generation of scholars in health policy and management.">보건정책관리연구소는 데이터 기반 보건정책 연구를 통하여 근거중심 의사결정을 지원하고, 지속가능하고 포용적인 보건의료체계 구축을 위한 전략을 개발하며, 보건정책관리 분야의 연구역량 강화 및 차세대 연구인재 양성에 기여함을 목적으로 합니다.</p>
+        <div class="history">
+          <h3 class="t" data-ko="연혁" data-en="History">연혁</h3>
+          <ul class="hlist">
+          <li class="hrow"><span class="hy t" data-ko="2026.12.17." data-en="17 Dec 2026">2026.12.17.</span><span class="hx t" data-ko="고려대학교 부설연구소 설립 승인(총장 결재)" data-en="Formally established as a Korea University research institute">고려대학교 부설연구소 설립 승인(총장 결재)</span></li>
+          <li class="hrow"><span class="hy t" data-ko="2026.12.9." data-en="9 Dec 2026">2026.12.9.</span><span class="hx t" data-ko="첫 연속세미나 「AI 시대 보건정책 및 건강형평성」 개시" data-en="First seminar series, “Health policy and health equity in the age of AI”, opens">첫 연속세미나 「AI 시대 보건정책 및 건강형평성」 개시</span></li>
+          <li class="hrow"><span class="hy t" data-ko="2025.8.9." data-en="9 Aug 2025">2025.8.9.</span><span class="hx t" data-ko="준연구소로 운영 시작" data-en="Begins operating as a preparatory institute">준연구소로 운영 시작</span></li>
+          </ul>
+        </div>
       </div>
       <div class="c5">
         <div class="sub" style="font-size:13px;color:var(--muted);margin-bottom:12px">
@@ -431,7 +463,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <b class="t" data-ko="고려대학교 보건정책관리연구소(준)" data-en="Institute of Health Policy and Management, Korea University">고려대학교 보건정책관리연구소(준)</b>
+      <b class="t" data-ko="고려대학교 보건정책관리연구소" data-en="Institute of Health Policy and Management, Korea University">고려대학교 보건정책관리연구소</b>
       <div class="t" data-ko="02841 서울특별시 성북구 안암로 145 하나과학관 B동 364호" data-en="Hana Science Hall B, Room 364, 145 Anam-ro, Seongbuk-gu, Seoul 02841, Korea">02841 서울특별시 성북구 안암로 145 하나과학관 B동 364호</div>
     </div>
     <div class="links">
@@ -454,7 +486,7 @@
     }
     btn.textContent = lang === 'en' ? '국문' : 'ENGLISH';
     document.documentElement.lang = lang === 'en' ? 'en' : 'ko';
-    document.title = lang === 'en' ? "Institute of Health Policy and Management · Korea University" : "보건정책관리연구소(준) · 고려대학교";
+    document.title = lang === 'en' ? "Institute of Health Policy and Management · Korea University" : "보건정책관리연구소 · 고려대학교";
     try { localStorage.setItem('ihpm-lang', lang); } catch (e) {}
   }
   var saved = 'ko';
